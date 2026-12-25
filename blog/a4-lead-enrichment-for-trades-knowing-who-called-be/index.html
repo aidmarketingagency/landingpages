@@ -99,6 +99,23 @@
             .byline-card { flex-direction: column; text-align: center; }
         }
     </style>
+    <script>window.GA4_MEASUREMENT_ID = 'G-XJ4X0426YM';</script>
+    <!-- GA4 loader: reads GA4_MEASUREMENT_ID from window config; no-op if absent -->
+    <script>
+    (function() {
+        var mid = window.GA4_MEASUREMENT_ID || '';
+        if (!mid) return;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + mid;
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        window.gtag = gtag;
+        gtag('js', new Date());
+        gtag('config', mid);
+    })();
+    </script>
 </head>
 <body>
 
@@ -132,7 +149,6 @@
             <nav class="post-toc" aria-label="On this page"><p class="post-toc-label">On this page</p><ol><li><a href="#what-is-lead-enrichment-for-trade-businesses">What is Lead Enrichment for Trade Businesses?</a></li><li><a href="#the-hidden-cost-of-unanswered-calls-why-context-matters">The Hidden Cost of Unanswered Calls: Why Context Matters</a></li><li><a href="#how-to-enrich-your-leads-before-the-callback">How to Enrich Your Leads Before the Callback</a></li><li><a href="#prioritizing-your-pipeline-who-to-call-first">Prioritizing Your Pipeline: Who to Call First</a></li><li><a href="#the-impact-real-world-results-in-booking-rates">The Impact: Real-World Results in Booking Rates</a></li><li><a href="#building-your-workflow-a-step-by-step-implementation-guide">Building Your Workflow: A Step-by-Step Implementation Guide</a></li></ol></nav>
 
             <div class="post-body">
-                <h1>Lead Enrichment for Small Business: A Contractor’s Playbook for Smarter Callbacks</h1>
 <p>Stop calling back leads blindly. Lead enrichment helps trade businesses identify caller intent, urgency, and history before you pick up the phone, turning missed opportunities into booked jobs.</p>
 <h2 id="what-is-lead-enrichment-for-trade-businesses">What is Lead Enrichment for Trade Businesses?</h2>
 <p>For a plumbing, HVAC, or flooring business, lead enrichment is the process of attaching context to an inbound call. Instead of just seeing a phone number on your screen, enrichment tools pull in data that tells you who is calling, where they live, and if they have worked with you before.</p>
