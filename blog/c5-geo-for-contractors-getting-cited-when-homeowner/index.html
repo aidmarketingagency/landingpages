@@ -99,6 +99,23 @@
             .byline-card { flex-direction: column; text-align: center; }
         }
     </style>
+    <script>window.GA4_MEASUREMENT_ID = 'G-XJ4X0426YM';</script>
+    <!-- GA4 loader: reads GA4_MEASUREMENT_ID from window config; no-op if absent -->
+    <script>
+    (function() {
+        var mid = window.GA4_MEASUREMENT_ID || '';
+        if (!mid) return;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + mid;
+        document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        window.gtag = gtag;
+        gtag('js', new Date());
+        gtag('config', mid);
+    })();
+    </script>
 </head>
 <body>
 
